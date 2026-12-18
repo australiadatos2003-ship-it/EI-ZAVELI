@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda | ZAVELI</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand logo" href="index.html">ZAVE<span>LI</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link " href="nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+        <li class="nav-item"><a class="nav-link " href="contacto.html">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link " href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link " href="noticias.html">Noticias</a></li>
+      </ul>
+      <a href="tienda.html" class="btn btn-zaveli ms-lg-3">Ver planes</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero text-center py-5"><div class="container"><span class="subtitulo">ELIGE TU OPCIÓN</span><h1 class="titulo-seccion mt-2">Nuestros planes y productos</h1><p class="texto-presentacion">Alternativas para organizar tus comidas durante la semana.</p></div></header>
+<main class="container pb-5">
+ <div class="text-center mb-4"><button class="btn btn-outline-success me-2" type="button" data-bs-toggle="popover" data-bs-title="Planes semanales" data-bs-content="Escoge la cantidad de comidas que mejor se adapte a tu rutina."><i class="bi bi-info-circle"></i> Información de planes</button></div>
+ <ul class="nav nav-tabs justify-content-center mb-4" id="tiendaTabs" role="tablist">
+  <li class="nav-item" role="presentation"><button class="nav-link active" id="planes-tab" data-bs-toggle="tab" data-bs-target="#planes" type="button" role="tab">Planes semanales</button></li>
+  <li class="nav-item" role="presentation"><button class="nav-link" id="comidas-tab" data-bs-toggle="tab" data-bs-target="#comidas" type="button" role="tab">Comidas y opciones</button></li>
+ </ul>
+ <div class="tab-content">
+  <div class="tab-pane fade show active" id="planes" role="tabpanel">
+   <div class="row g-4">
+    <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Ensaladas.jpeg" class="card-img-top imagen-tarjeta" alt="Plan de cinco comidas"><div class="card-body"><span class="badge text-bg-success">Inicial</span><h5 class="card-title mt-2">Plan de 5 comidas</h5><p>Una opción para probar y organizar algunos días de tu semana.</p><h4 class="precio">S/ 65.00</h4><button class="btn btn-zaveli" data-bs-toggle="modal" data-bs-target="#modalPlan" data-plan="Plan de 5 comidas">Ver ficha</button></div></div></div>
+    <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Menús semanales.jpeg" class="card-img-top imagen-tarjeta" alt="Plan de diez comidas"><div class="card-body"><span class="badge text-bg-warning">Recomendado</span><h5 class="card-title mt-2">Plan de 10 comidas</h5><p>Más variedad para acompañarte durante una semana ocupada.</p><h4 class="precio">S/ 120.00</h4><button class="btn btn-zaveli" data-bs-toggle="modal" data-bs-target="#modalPlan" data-plan="Plan de 10 comidas">Ver ficha</button></div></div></div>
+    <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Preparación.jpeg" class="card-img-top imagen-tarjeta" alt="Plan de quince comidas"><div class="card-body"><span class="badge text-bg-success">Completo</span><h5 class="card-title mt-2">Plan de 15 comidas</h5><p>Una alternativa para quienes desean dejar más comidas organizadas.</p><h4 class="precio">S/ 175.00</h4><button class="btn btn-zaveli" data-bs-toggle="modal" data-bs-target="#modalPlan" data-plan="Plan de 15 comidas">Ver ficha</button></div></div></div>
+   </div>
+  </div>
+  <div class="tab-pane fade" id="comidas" role="tabpanel"><div class="row g-4">
+   <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Ensaladas.jpeg" class="card-img-top imagen-tarjeta" alt="Comida fresca"><div class="card-body"><h5 class="card-title">Comidas frescas</h5><p>Opciones preparadas para disfrutar en tu rutina.</p><button class="btn btn-outline-success" data-bs-toggle="tooltip" title="Consulta la disponibilidad de opciones">Consultar disponibilidad</button></div></div></div>
+   <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Menús semanales.jpeg" class="card-img-top imagen-tarjeta" alt="Menús organizados"><div class="card-body"><h5 class="card-title">Menús organizados</h5><p>Alternativas para planificar con anticipación.</p><button class="btn btn-outline-success" data-bs-toggle="tooltip" title="Los menús pueden variar según disponibilidad">Más información</button></div></div></div>
+   <div class="col-md-4"><div class="card tarjeta-zaveli h-100"><img src="img/Preparación.jpeg" class="card-img-top imagen-tarjeta" alt="Preparación"><div class="card-body"><h5 class="card-title">Preparación cuidadosa</h5><p>Organización y atención en cada preparación.</p><button class="btn btn-outline-success" data-bs-toggle="tooltip" title="Escríbenos para conocer más">Consultar</button></div></div></div>
+  </div></div>
+ </div>
+</main>
+<div class="modal fade" id="modalPlan" tabindex="-1" aria-labelledby="modalPlanLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="modalPlanLabel">Ficha del plan</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div><div class="modal-body"><p id="nombrePlan" class="fw-bold text-success"></p><p>Incluye comidas organizadas para ayudarte a planificar tu semana. Para consultar disponibilidad y coordinar tu pedido, visita nuestra página de contacto.</p></div><div class="modal-footer"><a href="contacto.html" class="btn btn-zaveli">Consultar pedido</a><button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button></div></div></div></div>
+
+<footer class="mt-5">
+  <div class="container">
+    <h4>ZAVELI</h4><p>Tu semana empieza aquí.</p>
+    <div class="redes-sociales">
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+    </div>
+    <p class="mt-3 mb-0">© 2026 ZAVELI. Todos los derechos reservados.</p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+const modalPlan = document.getElementById('modalPlan');
+modalPlan.addEventListener('show.bs.modal', event => {
+ const boton = event.relatedTarget;
+ document.getElementById('nombrePlan').textContent = boton.getAttribute('data-plan');
+});
+</script>
+</body>
+</html>
